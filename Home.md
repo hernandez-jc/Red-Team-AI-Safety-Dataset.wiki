@@ -1,14 +1,23 @@
+#Taxonomy and Terminology for Aversarial Machine Learning (AML)
+
 
 ## 🚀 Red-Team AI Safety Dataset Wiki
 Economist × Computational Linguist × Bilingual Safety Specialist
 
-Hiring Signal: Production-scale red-teaming dataset (1000+ rows) demonstrating ML safety evaluation skills for LLM safety roles ($25–55/hr).
 
-Skills Demonstrated: Adversarial prompt engineering 
 
-Taxonomy-driven annotation 
 
-Risk classification 
+## Skills Demonstrated: Adversarial prompt engineering 
+
+* Securing applications of artificial intelligence (AI) against adversarial manipulations and attacks.
+
+* Categorization of common classes of attacks and their mitigations for PredAI and GenAI systems.
+
+* Taxonomy-driven annotation 
+
+* Standardized terminology for AML terms
+
+* Risk classification 
 
 ## 🎯 Value Proposition
 
